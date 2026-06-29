@@ -1,0 +1,20 @@
+canonical_identifier: bkk:krp/KR2n0017/WYG/v1/juan/0
+seq: 0
+front:
+  text: 卷一
+  hash: sha256:e5c62873d0a7bb0d8292c1cc00d0d918c227b5f8fa5e2e6758075a330c3dd469
+body:
+  text: 宋洪适撰孟郁脩堯廟碑帝堯碑成陽靈臺碑并隂高朕脩周公禮殿記孔廟置守廟百石碑韓勑造孔廟禮器碑并隂韓勑脩孔廟後碑史晨祠孔廟奏銘史晨饗孔廟後碑濟隂太守孟郁脩堯廟碑
+  hash: sha256:68f004daeb06f64461239b9145644f3e19576c533b82086fdea0b35e03cd213a
+  markers:
+  - {type: page-break, offset: 67, content: '', id: KR2n0017_WYG_001-1b, image: WYG0681/WYG0681-0445d.png}
+metadata:
+  title: 隸釋
+  edition:
+    short: WYG
+    label: 【四庫全書・文淵閣】
+  date: '2015-09-12 00:47:30.960562'
+  source:
+    repository: kanripo
+    path: KR2n0017/KR2n0017_000.txt
+hash: sha256:53b8323601df4de2b0259ed54a928e3d9524fb96394e9bd4af6066343d91dcaa

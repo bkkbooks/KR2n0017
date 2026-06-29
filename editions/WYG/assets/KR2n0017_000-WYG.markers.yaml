@@ -1,0 +1,75 @@
+canonical_identifier: bkk:krp/KR2n0017/WYG/v1/markers/0
+seq: 0
+markers:
+  front:
+  - {type: line-break, offset: 0, content: '', id: KR2n0017_WYG_000-front01}
+  - {type: line-break, offset: 1, content: '', id: KR2n0017_WYG_000-front02}
+  body:
+  - {type: 'kr:newline', offset: 0, content: '
+
+      ', id: KR2n0017_WYG_000-bkkkrnewl1}
+  - {type: line-break, offset: 0, content: '', id: KR2n0017_WYG_000-front03}
+  - {type: indent, offset: 0, content: 　　　　　　　　　　　　　, id: KR2n0017_WYG_000-bkkind1}
+  - {type: line-break, offset: 1, content: '', id: KR2n0017_WYG_000-front04}
+  - {type: indent, offset: 1, content: 　, id: KR2n0017_WYG_000-bkkind2}
+  - {type: line-break, offset: 1, content: '', id: KR2n0017_WYG_000-front05}
+  - {type: indent, offset: 3, content: 　, id: KR2n0017_WYG_000-bkkind3}
+  - {type: 'kr:newline', offset: 4, content: '
+
+      ', id: KR2n0017_WYG_000-bkkkrnewl2}
+  - {type: line-break, offset: 4, content: '', id: KR2n0017_WYG_000-front06}
+  - {type: indent, offset: 4, content: 　, id: KR2n0017_WYG_000-bkkind4}
+  - {type: line-break, offset: 4, content: '', id: KR2n0017_WYG_000-front07}
+  - {type: indent, offset: 4, content: 　, id: KR2n0017_WYG_000-bkkind5}
+  - {type: line-break, offset: 9, content: '', id: KR2n0017_WYG_000-front08}
+  - {type: indent, offset: 10, content: 　　　　, id: KR2n0017_WYG_000-bkkind6}
+  - {type: 'kr:newline', offset: 13, content: '
+
+      ', id: KR2n0017_WYG_000-bkkkrnewl3}
+  - {type: line-break, offset: 13, content: '', id: KR2n0017_WYG_000-front09}
+  - {type: indent, offset: 13, content: 　　, id: KR2n0017_WYG_000-bkkind7}
+  - {type: punctuation, offset: 18, content: (, id: KR2n0017_WYG_000-bkkpn1}
+  - {type: punctuation, offset: 20, content: /, id: KR2n0017_WYG_000-bkkpn2}
+  - {type: punctuation, offset: 20, content: ), id: KR2n0017_WYG_000-bkkpn3}
+  - {type: indent, offset: 20, content: 　　　, id: KR2n0017_WYG_000-bkkind8}
+  - {type: 'kr:newline', offset: 28, content: '
+
+      ', id: KR2n0017_WYG_000-bkkkrnewl4}
+  - {type: line-break, offset: 28, content: '', id: KR2n0017_WYG_000-front10}
+  - {type: indent, offset: 28, content: 　　, id: KR2n0017_WYG_000-bkkind9}
+  - {type: indent, offset: 36, content: 　　, id: KR2n0017_WYG_000-bkkind10}
+  - {type: punctuation, offset: 44, content: (, id: KR2n0017_WYG_000-bkkpn4}
+  - {type: punctuation, offset: 45, content: /, id: KR2n0017_WYG_000-bkkpn5}
+  - {type: punctuation, offset: 46, content: ), id: KR2n0017_WYG_000-bkkpn6}
+  - {type: 'kr:newline', offset: 46, content: '
+
+      ', id: KR2n0017_WYG_000-bkkkrnewl5}
+  - {type: line-break, offset: 46, content: '', id: KR2n0017_WYG_000-front11}
+  - {type: indent, offset: 46, content: 　　, id: KR2n0017_WYG_000-bkkind11}
+  - {type: indent, offset: 53, content: 　, id: KR2n0017_WYG_000-bkkind12}
+  - {type: line-break, offset: 53, content: '', id: KR2n0017_WYG_000-front12}
+  - {type: indent, offset: 53, content: 　　, id: KR2n0017_WYG_000-bkkind13}
+  - {type: line-break, offset: 55, content: '', id: KR2n0017_WYG_000-front13}
+  - {type: 'kr:newline', offset: 60, content: '
+
+      ', id: KR2n0017_WYG_000-bkkkrnewl6}
+  - {type: line-break, offset: 60, content: '', id: KR2n0017_WYG_000-front14}
+  - {type: indent, offset: 60, content: 　　, id: KR2n0017_WYG_000-bkkind14}
+  - {type: line-break, offset: 65, content: '', id: KR2n0017_WYG_000-front15}
+  - {type: 'kr:non-cjk', offset: 65, content: <, id: KR2n0017_WYG_000-bkkkrnonc1}
+  - {type: line-break, offset: 65, content: '', id: KR2n0017_WYG_000-front16}
+  - {type: 'kr:newline', offset: 67, content: '
+
+      ', id: KR2n0017_WYG_000-bkkkrnewl7}
+  - {type: 'kr:newline', offset: 67, content: '
+
+      ', id: KR2n0017_WYG_000-bkkkrnewl8}
+  - {type: line-break, offset: 67, content: '', id: KR2n0017_WYG_001-1b01}
+  - {type: indent, offset: 67, content: 　　, id: KR2n0017_WYG_000-bkkind15}
+  - {type: line-break, offset: 67, content: '', id: KR2n0017_WYG_001-1b02}
+  - {type: indent, offset: 67, content: 　, id: KR2n0017_WYG_000-bkkind16}
+  - {type: 'kr:newline', offset: 77, content: '
+
+      ', id: KR2n0017_WYG_000-bkkkrnewl9}
+  back: []
+hash: sha256:1638495e73e156407b3f2c386544cd052379ac3ba6bfed3ceafff37d5bc83c66

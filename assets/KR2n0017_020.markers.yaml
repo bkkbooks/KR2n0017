@@ -430,6 +430,7 @@ markers:
   - {type: line-break, offset: 1202, content: '', id: KR2n0017_SBCK_020-5a07}
   - {type: punctuation, offset: 1213, content: (, id: KR2n0017_krp_020-bkkpn1}
   - {type: variant, offset: 1213, length: 9, content: 名件二字水經誤也折, WYG: ''}
+  - {type: voice, offset: 1213, length: 18, name: note, id: n1}
   - {type: 'kr:non-cjk', offset: 1221, content: <, id: KR2n0017_krp_020-bkkkrnonc1}
   - {type: 'kr:non-cjk', offset: 1222, content: t="33", id: KR2n0017_krp_020-bkkkrnonc2}
   - {type: punctuation, offset: 1222, content: /, id: KR2n0017_krp_020-bkkpn2}
@@ -743,6 +744,7 @@ markers:
   - {type: line-break, offset: 2069, content: '', id: KR2n0017_SBCK_020-8b02}
   - {type: indent, offset: 2069, content: 　　　　, id: KR2n0017_krp_020-bkkind28}
   - {type: punctuation, offset: 2071, content: (, id: KR2n0017_krp_020-bkkpn4}
+  - {type: voice, offset: 2071, length: 11, name: note, id: n2}
   - {type: variant, offset: 2072, length: 0, content: '', WYG: 三字石經魏}
   - {type: 'kr:non-cjk', offset: 2076, content: <, id: KR2n0017_krp_020-bkkkrnonc4}
   - {type: variant, offset: 2076, length: 6, content: 折魏三字石經, WYG: ''}
@@ -925,6 +927,7 @@ markers:
   - {type: indent, offset: 2572, content: 　　　　, id: KR2n0017_krp_020-bkkind33}
   - {type: punctuation, offset: 2577, content: (, id: KR2n0017_krp_020-bkkpn7}
   - {type: variant, offset: 2577, length: 3, content: 界碑折, WYG: ''}
+  - {type: voice, offset: 2577, length: 6, name: note, id: n3}
   - {type: 'kr:non-cjk', offset: 2579, content: <, id: KR2n0017_krp_020-bkkkrnonc7}
   - {type: 'kr:non-cjk', offset: 2580, content: t="33", id: KR2n0017_krp_020-bkkkrnonc8}
   - {type: punctuation, offset: 2580, content: /, id: KR2n0017_krp_020-bkkpn8}
@@ -1000,6 +1003,7 @@ markers:
   - {type: indent, offset: 2719, content: 　　　　, id: KR2n0017_krp_020-bkkind37}
   - {type: punctuation, offset: 2723, content: (, id: KR2n0017_krp_020-bkkpn10}
   - {type: variant, offset: 2723, length: 0, content: '', WYG: 九山}
+  - {type: voice, offset: 2723, length: 5, name: note, id: n4}
   - {type: 'kr:non-cjk', offset: 2725, content: <, id: KR2n0017_krp_020-bkkkrnonc10}
   - {type: variant, offset: 2725, length: 3, content: 折九山, WYG: ''}
   - {type: 'kr:non-cjk', offset: 2726, content: t="33", id: KR2n0017_krp_020-bkkkrnonc11}
@@ -1175,6 +1179,7 @@ markers:
   - {type: line-break, offset: 3175, content: '', id: KR2n0017_SBCK_020-12b04}
   - {type: indent, offset: 3175, content: 　　　　, id: KR2n0017_krp_020-bkkind44}
   - {type: punctuation, offset: 3178, content: (, id: KR2n0017_krp_020-bkkpn13}
+  - {type: voice, offset: 3178, length: 7, name: note, id: n5}
   - {type: variant, offset: 3179, length: 0, content: '', WYG: 騰碑袁}
   - {type: variant, offset: 3180, length: 4, content: 碑折袁騰, WYG: ''}
   - {type: 'kr:non-cjk', offset: 3181, content: <, id: KR2n0017_krp_020-bkkkrnonc13}
@@ -1253,6 +1258,7 @@ markers:
   - {type: line-break, offset: 3374, content: '', id: KR2n0017_SBCK_020-13a09}
   - {type: indent, offset: 3374, content: 　　　　, id: KR2n0017_krp_020-bkkind47}
   - {type: punctuation, offset: 3379, content: (, id: KR2n0017_krp_020-bkkpn16}
+  - {type: voice, offset: 3379, length: 8, name: note, id: n6}
   - {type: variant, offset: 3380, length: 4, content: 嬰碑折許, WYG: ''}
   - {type: 'kr:non-cjk', offset: 3382, content: <, id: KR2n0017_krp_020-bkkkrnonc16}
   - {type: 'kr:non-cjk', offset: 3383, content: t="33", id: KR2n0017_krp_020-bkkkrnonc17}
@@ -1299,6 +1305,7 @@ markers:
   - {type: indent, offset: 3471, content: 　　　　, id: KR2n0017_krp_020-bkkind48}
   - {type: punctuation, offset: 3475, content: (, id: KR2n0017_krp_020-bkkpn19}
   - {type: variant, offset: 3475, length: 2, content: 闕折, WYG: ''}
+  - {type: voice, offset: 3475, length: 4, name: note, id: n7}
   - {type: 'kr:non-cjk', offset: 3476, content: <, id: KR2n0017_krp_020-bkkkrnonc19}
   - {type: 'kr:non-cjk', offset: 3477, content: t="33", id: KR2n0017_krp_020-bkkkrnonc20}
   - {type: punctuation, offset: 3477, content: /, id: KR2n0017_krp_020-bkkpn20}
@@ -1318,6 +1325,7 @@ markers:
   - {type: punctuation, offset: 3513, content: (, id: KR2n0017_krp_020-bkkpn22}
   - {type: variant, offset: 3513, length: 0, content: '', WYG: 北有雙石闕魏}
   - {type: substitution, offset: 3513, original: 黄, replacement: 黃, reason: scribal-variant-collapsed, mapping: {identifier: 'bkk:mapping/variant-fold-v1', hash: 'sha256:9bc9a4233a10ab6fe6494b31262c157187fd580f02a97cad91be81ccd48f7a20', entry: vf-20825}}
+  - {type: voice, offset: 3513, length: 16, name: note, id: n8}
   - {type: substitution, offset: 3517, original: 逕, replacement: 徑, reason: scribal-variant-collapsed, mapping: {identifier: 'bkk:mapping/variant-fold-v1', hash: 'sha256:9bc9a4233a10ab6fe6494b31262c157187fd580f02a97cad91be81ccd48f7a20', entry: vf-16737}}
   - {type: 'kr:non-cjk', offset: 3519, content: <, id: KR2n0017_krp_020-bkkkrnonc22}
   - {type: variant, offset: 3519, length: 7, content: 折北有雙石闕魏, WYG: 所}
@@ -1732,6 +1740,7 @@ markers:
   - {type: indent, offset: 4578, content: 　　　　, id: KR2n0017_krp_020-bkkind64}
   - {type: punctuation, offset: 4581, content: (, id: KR2n0017_krp_020-bkkpn28}
   - {type: variant, offset: 4581, length: 0, content: '', WYG: 魏徐}
+  - {type: voice, offset: 4581, length: 5, name: note, id: n9}
   - {type: 'kr:non-cjk', offset: 4583, content: <, id: KR2n0017_krp_020-bkkkrnonc28}
   - {type: variant, offset: 4583, length: 3, content: 折魏徐, WYG: ''}
   - {type: 'kr:non-cjk', offset: 4584, content: t="33", id: KR2n0017_krp_020-bkkkrnonc29}
@@ -1823,6 +1832,7 @@ markers:
   - {type: variant, offset: 4816, length: 1, content: 玄, WYG: 𤣥}
   - {type: punctuation, offset: 4819, content: (, id: KR2n0017_krp_020-bkkpn31}
   - {type: variant, offset: 4819, length: 0, content: '', WYG: 三鼎文}
+  - {type: voice, offset: 4819, length: 7, name: note, id: n10}
   - {type: variant, offset: 4821, length: 4, content: 文折三鼎, WYG: ''}
   - {type: 'kr:non-cjk', offset: 4822, content: <, id: KR2n0017_krp_020-bkkkrnonc31}
   - {type: 'kr:non-cjk', offset: 4823, content: t="33", id: KR2n0017_krp_020-bkkkrnonc32}
@@ -2383,6 +2393,7 @@ markers:
   - {type: indent, offset: 6313, content: 　　　　, id: KR2n0017_krp_020-bkkind92}
   - {type: punctuation, offset: 6317, content: (, id: KR2n0017_krp_020-bkkpn34}
   - {type: variant, offset: 6317, length: 0, content: '', WYG: 郭先}
+  - {type: voice, offset: 6317, length: 5, name: note, id: n11}
   - {type: 'kr:non-cjk', offset: 6319, content: <, id: KR2n0017_krp_020-bkkkrnonc34}
   - {type: variant, offset: 6319, length: 3, content: 折郭先, WYG: ''}
   - {type: 'kr:non-cjk', offset: 6320, content: t="33", id: KR2n0017_krp_020-bkkkrnonc35}
@@ -2424,6 +2435,7 @@ markers:
   - {type: indent, offset: 6420, content: 　　　　, id: KR2n0017_krp_020-bkkind93}
   - {type: punctuation, offset: 6423, content: (, id: KR2n0017_krp_020-bkkpn37}
   - {type: variant, offset: 6423, length: 0, content: '', WYG: 魏張}
+  - {type: voice, offset: 6423, length: 5, name: note, id: n12}
   - {type: 'kr:non-cjk', offset: 6425, content: <, id: KR2n0017_krp_020-bkkkrnonc37}
   - {type: variant, offset: 6425, length: 3, content: 折魏張, WYG: ''}
   - {type: 'kr:non-cjk', offset: 6426, content: t="33", id: KR2n0017_krp_020-bkkkrnonc38}
@@ -2533,6 +2545,7 @@ markers:
   - {type: line-break, offset: 6705, content: '', id: KR2n0017_SBCK_020-26a02}
   - {type: indent, offset: 6705, content: 　　　　, id: KR2n0017_krp_020-bkkind97}
   - {type: punctuation, offset: 6708, content: (, id: KR2n0017_krp_020-bkkpn40}
+  - {type: voice, offset: 6708, length: 7, name: note, id: n13}
   - {type: variant, offset: 6709, length: 0, content: '', WYG: 萌碑樊}
   - {type: variant, offset: 6710, length: 4, content: 碑折樊萌, WYG: ''}
   - {type: 'kr:non-cjk', offset: 6711, content: <, id: KR2n0017_krp_020-bkkkrnonc40}
@@ -2877,6 +2890,7 @@ markers:
   - {type: indent, offset: 7666, content: 　　　　, id: KR2n0017_krp_020-bkkind110}
   - {type: punctuation, offset: 7670, content: (, id: KR2n0017_krp_020-bkkpn43}
   - {type: variant, offset: 7670, length: 11, content: 蜀志光作光終作絡濡作瑞, WYG: ''}
+  - {type: voice, offset: 7670, length: 11, name: note, id: n14}
   - {type: punctuation, offset: 7681, content: ), id: KR2n0017_krp_020-bkkpn44}
   - {type: 'kr:newline', offset: 7681, content: '
 
@@ -2988,6 +3002,7 @@ markers:
   - {type: indent, offset: 7980, content: 　　　　, id: KR2n0017_krp_020-bkkind114}
   - {type: punctuation, offset: 7984, content: (, id: KR2n0017_krp_020-bkkpn45}
   - {type: variant, offset: 7984, length: 2, content: 碑折, WYG: ''}
+  - {type: voice, offset: 7984, length: 4, name: note, id: n15}
   - {type: 'kr:non-cjk', offset: 7985, content: <, id: KR2n0017_krp_020-bkkkrnonc43}
   - {type: 'kr:non-cjk', offset: 7986, content: t="33", id: KR2n0017_krp_020-bkkkrnonc44}
   - {type: punctuation, offset: 7986, content: /, id: KR2n0017_krp_020-bkkpn46}
@@ -3209,4 +3224,4 @@ markers:
 
       ', id: KR2n0017_krp_020-bkkkrnewl632}
   back: []
-hash: sha256:532c4c5161145d4132c1e8fb505cdf598b3d3ac2e10d8033d404fbc77fe5bc29
+hash: sha256:79721b862dcf330753eb2dcb1c544af16ebcd8f3152d6e06c056eb804e6e7ec7

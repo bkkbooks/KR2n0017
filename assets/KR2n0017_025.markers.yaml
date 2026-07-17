@@ -227,6 +227,7 @@ markers:
   - {type: indent, offset: 345, content: 　　　　, id: KR2n0017_krp_025-bkkind51}
   - {type: punctuation, offset: 352, content: (, id: KR2n0017_krp_025-bkkpn1}
   - {type: variant, offset: 352, length: 0, content: '', WYG: 漢時文字多與今𨽻書}
+  - {type: voice, offset: 352, length: 18, name: note, id: n1}
   - {type: 'kr:non-cjk', offset: 360, content: <, id: KR2n0017_krp_025-bkkkrnonc1}
   - {type: variant, offset: 360, length: 10, content: 折漢時文字多與今隷書, WYG: ''}
   - {type: 'kr:non-cjk', offset: 361, content: t="33", id: KR2n0017_krp_025-bkkkrnonc2}
@@ -517,6 +518,7 @@ markers:
   - {type: variant, offset: 1169, length: 1, content: 世, WYG: 丗}
   - {type: punctuation, offset: 1179, content: (, id: KR2n0017_krp_025-bkkpn4}
   - {type: variant, offset: 1179, length: 0, content: '', WYG: 余為淄州同官李}
+  - {type: voice, offset: 1179, length: 26, name: note, id: n2}
   - {type: variant, offset: 1184, length: 1, content: 冡, SBCK: 􅃁}
   - {type: variant, offset: 1184, length: 1, content: 冡, WYG: 冢}
   - {type: 'kr:non-cjk', offset: 1186, content: <, id: KR2n0017_krp_025-bkkkrnonc4}
@@ -763,6 +765,7 @@ markers:
   - {type: line-break, offset: 1889, content: '', id: KR2n0017_SBCK_025-7a09}
   - {type: punctuation, offset: 1893, content: (, id: KR2n0017_krp_025-bkkpn10}
   - {type: variant, offset: 1893, length: 0, content: '', WYG: 余後見市中印本歐陽公廬陵集别}
+  - {type: voice, offset: 1893, length: 29, name: note, id: n3}
   - {type: substitution, offset: 1895, original: 䟦, replacement: 跋, reason: scribal-variant-collapsed, mapping: {identifier: 'bkk:mapping/variant-fold-v1', hash: 'sha256:9bc9a4233a10ab6fe6494b31262c157187fd580f02a97cad91be81ccd48f7a20', entry: vf-19443}}
   - {type: 'kr:non-cjk', offset: 1907, content: <, id: KR2n0017_krp_025-bkkkrnonc10}
   - {type: variant, offset: 1907, length: 15, content: 折余後見市中印本歐陽公廬陵集别, WYG: ''}
@@ -1139,6 +1142,7 @@ markers:
   - {type: substitution, offset: 2956, original: 菑, replacement: 災, reason: scribal-variant-collapsed, mapping: {identifier: 'bkk:mapping/variant-fold-v1', hash: 'sha256:9bc9a4233a10ab6fe6494b31262c157187fd580f02a97cad91be81ccd48f7a20', entry: vf-16583}}
   - {type: punctuation, offset: 2966, content: (, id: KR2n0017_krp_025-bkkpn13}
   - {type: variant, offset: 2966, length: 0, content: '', WYG: 按第五氏亦}
+  - {type: voice, offset: 2966, length: 21, name: note, id: n4}
   - {type: substitution, offset: 2970, original: 関, replacement: 關, reason: scribal-variant-collapsed, mapping: {identifier: 'bkk:mapping/variant-fold-v1', hash: 'sha256:9bc9a4233a10ab6fe6494b31262c157187fd580f02a97cad91be81ccd48f7a20', entry: vf-19734}}
   - {type: 'kr:non-cjk', offset: 2971, content: <, id: KR2n0017_krp_025-bkkkrnonc13}
   - {type: variant, offset: 2971, length: 11, content: 折按第五氏亦于田氏也折, WYG: ''}
@@ -1695,6 +1699,7 @@ markers:
   - {type: variant, offset: 4591, length: 1, content: 于, WYG: 於}
   - {type: punctuation, offset: 4593, content: (, id: KR2n0017_krp_025-bkkpn19}
   - {type: variant, offset: 4593, length: 2, content: 字折, WYG: ''}
+  - {type: voice, offset: 4593, length: 4, name: note, id: n5}
   - {type: 'kr:non-cjk', offset: 4594, content: <, id: KR2n0017_krp_025-bkkkrnonc19}
   - {type: 'kr:non-cjk', offset: 4595, content: t="33", id: KR2n0017_krp_025-bkkkrnonc20}
   - {type: punctuation, offset: 4595, content: /, id: KR2n0017_krp_025-bkkpn20}
@@ -2666,6 +2671,7 @@ markers:
   - {type: line-break, offset: 7288, content: '', id: KR2n0017_SBCK_025-24b09}
   - {type: punctuation, offset: 7292, content: (, id: KR2n0017_krp_025-bkkpn22}
   - {type: variant, offset: 7292, length: 3, content: 一字折, WYG: ''}
+  - {type: voice, offset: 7292, length: 6, name: note, id: n6}
   - {type: 'kr:non-cjk', offset: 7294, content: <, id: KR2n0017_krp_025-bkkkrnonc22}
   - {type: 'kr:non-cjk', offset: 7295, content: t="33", id: KR2n0017_krp_025-bkkkrnonc23}
   - {type: punctuation, offset: 7295, content: /, id: KR2n0017_krp_025-bkkpn23}
@@ -2816,4 +2822,4 @@ markers:
 
       ', id: KR2n0017_krp_025-bkkkrnewl505}
   back: []
-hash: sha256:3e452e8abc1cc7d27440e719e18232ccdd7b05ef40e04b119a9722d4b30abc59
+hash: sha256:6064239b0321b738fbb7bdcbac9f78e7e38e79be82f353e615a93a075e1b7f77

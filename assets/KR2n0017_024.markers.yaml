@@ -1535,6 +1535,7 @@ markers:
   - {type: variant, offset: 4075, length: 1, content: 侯, WYG: 俟}
   - {type: punctuation, offset: 4078, content: (, id: KR2n0017_krp_024-bkkpn1}
   - {type: variant, offset: 4078, length: 13, content: 伏鹿之形近歲靑州獲一噐亦折, WYG: ''}
+  - {type: voice, offset: 4078, length: 42, name: note, id: n1}
   - {type: variant, offset: 4086, length: 1, content: 獲, SBCK: 􅀗}
   - {type: substitution, offset: 4088, original: 噐, replacement: 器, reason: scribal-variant-collapsed, mapping: {identifier: 'bkk:mapping/variant-fold-v1', hash: 'sha256:9bc9a4233a10ab6fe6494b31262c157187fd580f02a97cad91be81ccd48f7a20', entry: vf-19686}}
   - {type: 'kr:non-cjk', offset: 4090, content: <, id: KR2n0017_krp_024-bkkkrnonc2}
@@ -1825,6 +1826,7 @@ markers:
   - {type: line-break, offset: 4876, content: '', id: KR2n0017_SBCK_024-16b07}
   - {type: punctuation, offset: 4880, content: (, id: KR2n0017_krp_024-bkkpn7}
   - {type: variant, offset: 4880, length: 0, content: '', WYG: 下闕}
+  - {type: voice, offset: 4880, length: 5, name: note, id: n2}
   - {type: 'kr:non-cjk', offset: 4882, content: <, id: KR2n0017_krp_024-bkkkrnonc8}
   - {type: variant, offset: 4882, length: 3, content: 折下闕, WYG: ''}
   - {type: 'kr:non-cjk', offset: 4883, content: t="33", id: KR2n0017_krp_024-bkkkrnonc9}
@@ -1840,6 +1842,7 @@ markers:
   - {type: variant, offset: 4910, length: 1, content: 胤, WYG: 𦙍}
   - {type: punctuation, offset: 4913, content: (, id: KR2n0017_krp_024-bkkpn10}
   - {type: variant, offset: 4913, length: 0, content: '', WYG: 其石}
+  - {type: voice, offset: 4913, length: 5, name: note, id: n3}
   - {type: 'kr:non-cjk', offset: 4915, content: <, id: KR2n0017_krp_024-bkkkrnonc11}
   - {type: variant, offset: 4915, length: 4, content: 折其名懐, WYG: 懷}
   - {type: 'kr:non-cjk', offset: 4916, content: t="33", id: KR2n0017_krp_024-bkkkrnonc12}
@@ -1952,6 +1955,7 @@ markers:
   - {type: substitution, offset: 5184, original: 寕, replacement: 寧, reason: scribal-variant-collapsed, mapping: {identifier: 'bkk:mapping/variant-fold-v1', hash: 'sha256:9bc9a4233a10ab6fe6494b31262c157187fd580f02a97cad91be81ccd48f7a20', entry: vf-16282}}
   - {type: punctuation, offset: 5189, content: (, id: KR2n0017_krp_024-bkkpn13}
   - {type: variant, offset: 5189, length: 3, content: 摩㓕折, WYG: ''}
+  - {type: voice, offset: 5189, length: 6, name: note, id: n4}
   - {type: substitution, offset: 5190, original: 㓕, replacement: 滅, reason: scribal-variant-collapsed, mapping: {identifier: 'bkk:mapping/variant-fold-v1', hash: 'sha256:9bc9a4233a10ab6fe6494b31262c157187fd580f02a97cad91be81ccd48f7a20', entry: vf-19692}}
   - {type: 'kr:non-cjk', offset: 5191, content: <, id: KR2n0017_krp_024-bkkkrnonc14}
   - {type: 'kr:non-cjk', offset: 5192, content: t="33", id: KR2n0017_krp_024-bkkkrnonc15}
@@ -2534,6 +2538,7 @@ markers:
   - {type: line-break, offset: 6709, content: '', id: KR2n0017_SBCK_024-22b06}
   - {type: punctuation, offset: 6720, content: (, id: KR2n0017_krp_024-bkkpn16}
   - {type: variant, offset: 6720, length: 0, content: '', WYG: 下闕}
+  - {type: voice, offset: 6720, length: 5, name: note, id: n5}
   - {type: 'kr:non-cjk', offset: 6722, content: <, id: KR2n0017_krp_024-bkkkrnonc17}
   - {type: variant, offset: 6722, length: 3, content: 折下闕, WYG: ''}
   - {type: 'kr:non-cjk', offset: 6723, content: t="33", id: KR2n0017_krp_024-bkkkrnonc18}
@@ -2710,6 +2715,7 @@ markers:
   - {type: variant, offset: 7260, length: 1, content: 季, WYG: 李}
   - {type: punctuation, offset: 7268, content: (, id: KR2n0017_krp_024-bkkpn19}
   - {type: variant, offset: 7268, length: 3, content: 作縉折, WYG: ''}
+  - {type: voice, offset: 7268, length: 6, name: note, id: n6}
   - {type: 'kr:non-cjk', offset: 7270, content: <, id: KR2n0017_krp_024-bkkkrnonc20}
   - {type: 'kr:non-cjk', offset: 7271, content: t="33", id: KR2n0017_krp_024-bkkkrnonc21}
   - {type: punctuation, offset: 7271, content: /, id: KR2n0017_krp_024-bkkpn20}
@@ -2971,6 +2977,7 @@ markers:
   - {type: substitution, offset: 7972, original: 盖, replacement: 蓋, reason: scribal-variant-collapsed, mapping: {identifier: 'bkk:mapping/variant-fold-v1', hash: 'sha256:9bc9a4233a10ab6fe6494b31262c157187fd580f02a97cad91be81ccd48f7a20', entry: vf-17353}}
   - {type: punctuation, offset: 7976, content: (, id: KR2n0017_krp_024-bkkpn22}
   - {type: variant, offset: 7976, length: 0, content: '', WYG: 下闕}
+  - {type: voice, offset: 7976, length: 5, name: note, id: n7}
   - {type: 'kr:non-cjk', offset: 7978, content: <, id: KR2n0017_krp_024-bkkkrnonc23}
   - {type: variant, offset: 7978, length: 3, content: 折下闕, WYG: ''}
   - {type: 'kr:non-cjk', offset: 7979, content: t="33", id: KR2n0017_krp_024-bkkkrnonc24}
@@ -3159,4 +3166,4 @@ markers:
 
       ', id: KR2n0017_krp_024-bkkkrnewl544}
   back: []
-hash: sha256:14bec5187ee6ab27d0a3b7d1739d8f1d06d11ce40ee7e626d542fd94e802403f
+hash: sha256:884297eff0943cc1cff70a8e62ea89c14fb5509fa5a3fbc2093c0e36557056dc

@@ -115,6 +115,7 @@ markers:
   - {type: line-break, offset: 117, content: '', id: KR2n0017_SBCK_022-1b07}
   - {type: indent, offset: 117, content: 　　, id: KR2n0017_krp_022-bkkind29}
   - {type: punctuation, offset: 120, content: (, id: KR2n0017_krp_022-bkkpn1}
+  - {type: voice, offset: 120, length: 6, name: note, id: n1}
   - {type: punctuation, offset: 126, content: ), id: KR2n0017_krp_022-bkkpn2}
   - {type: 'kr:newline', offset: 129, content: '
 
@@ -787,6 +788,7 @@ markers:
   - {type: substitution, offset: 1954, original: 恠, replacement: 怪, reason: scribal-variant-collapsed, mapping: {identifier: 'bkk:mapping/variant-fold-v1', hash: 'sha256:9bc9a4233a10ab6fe6494b31262c157187fd580f02a97cad91be81ccd48f7a20', entry: vf-16791}}
   - {type: punctuation, offset: 1964, content: (, id: KR2n0017_krp_022-bkkpn3}
   - {type: variant, offset: 1964, length: 5, content: 月三十日折, WYG: ''}
+  - {type: voice, offset: 1964, length: 10, name: note, id: n2}
   - {type: 'kr:non-cjk', offset: 1968, content: <, id: KR2n0017_krp_022-bkkkrnonc1}
   - {type: 'kr:non-cjk', offset: 1969, content: t="33", id: KR2n0017_krp_022-bkkkrnonc2}
   - {type: punctuation, offset: 1969, content: /, id: KR2n0017_krp_022-bkkpn4}
@@ -2225,4 +2227,4 @@ markers:
 
       ', id: KR2n0017_krp_022-bkkkrnewl392}
   back: []
-hash: sha256:b134376e46cb4707ca09accf3e4f22efacc10c0e5c2dcc9c2f93fe81da21401d
+hash: sha256:550b540555bf7c56bd2196acda62d3c5cbd52b9c20af39c6711ec917a594a05d
